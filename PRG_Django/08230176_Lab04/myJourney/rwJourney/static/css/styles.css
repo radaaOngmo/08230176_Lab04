@@ -1,0 +1,35 @@
+/* General page style */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #ffe6f0; /* light pink */
+    color: #4d004d;
+    padding: 20px;
+}
+
+/* Headings */
+h1 {
+    color: #ff3399;
+}
+
+/* Paragraphs */
+p {
+    font-size: 18px;
+}
+
+/* Links */
+a {
+    text-decoration: none;
+    color: #cc0066;
+    font-weight: bold;
+}
+
+a:hover {
+    color: #ff3399;
+}
+
+/* Admin screenshots styling */
+.admin-screenshot {
+    width: 500px;
+    border: 2px solid #ff99cc;
+    margin: 10px 0;
+}

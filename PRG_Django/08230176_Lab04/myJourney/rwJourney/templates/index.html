@@ -1,0 +1,22 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My Learning Journey</title>
+    <link rel="stylesheet" href="{% static 'css/styles.css' %}">
+</head>
+<body>
+    <h1>My Learning Journey</h1>
+
+    {% for item in journey %}
+        <h2>{{ item.title }}</h2>
+        <p>{{ item.description }}</p>
+    {% endfor %}
+
+    <h3>Admin Interface</h3>
+    <img src="{% static 'images/1le.png' %}" alt="Admin Screenshot">
+
+    <a href="{% url 'about_me' %}">About Me</a>
+</body>
+</html>
